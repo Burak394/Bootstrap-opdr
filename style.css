@@ -1,0 +1,64 @@
+/* Eigen stijlen. Bootstrap doet het zware werk; hier staan alleen de
+   onderdelen die we zelf willen aanpassen. */
+
+:root {
+  --paneel-achtergrond: rgba(255, 255, 255, 0.92);
+}
+
+body {
+  background-color: #f8f9fa;
+}
+
+/* De twee kolommen met achtergrondafbeelding krijgen een vaste minimumhoogte,
+   zodat de tekstpanelen ook op brede schermen mooi in beeld staan. */
+.section-image {
+  min-height: 24rem;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Vier verschillende kattenfoto's, lokaal opgeslagen uit https://placecats.com/ */
+.image-one {
+  background-image: url("./images/cat-bg-1.jpg");
+}
+
+.image-two {
+  background-image: url("./images/cat-bg-2.jpg");
+}
+
+.image-three {
+  background-image: url("./images/cat-bg-3.jpg");
+}
+
+.image-four {
+  background-image: url("./images/cat-bg-4.jpg");
+}
+
+/* De extra div om de tekst heen: witte achtergrond + afgeronde hoekjes. */
+.text-panel {
+  background-color: var(--paneel-achtergrond);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.text-panel p:last-child {
+  margin-bottom: 0;
+}
+
+/* Zorg dat alle kaartafbeeldingen dezelfde verhouding hebben. */
+.card-img-top {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+/* Op kleine schermen mogen de beeldvakken iets lager zijn. */
+@media (max-width: 767.98px) {
+  .section-image {
+    min-height: 20rem;
+  }
+
+  .text-panel {
+    padding: 1.5rem;
+  }
+}

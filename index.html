@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Opdracht 2 - Bootstrap Rows and columns</title>
+
+    <!-- Bootstrap CSS via CDN (bron: getbootstrap.com/docs/5.3/getting-started/introduction/) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <!-- Eigen stylesheet: altijd ná Bootstrap laden, zodat onze regels kunnen overschrijven -->
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <main>
+      <!-- SECTIE 1: tabel met 5 rijen (1 header-rij + 4 data-rijen) en 4 kolommen -->
+      <section id="tabel" class="py-5 bg-light">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <h1 class="display-5 fw-bold mb-2">Bootstrap Rows and columns</h1>
+              <p class="lead mb-4">Een overzicht van de onderdelen van deze opdracht.</p>
+
+              <div class="table-responsive shadow-sm rounded">
+                <table class="table table-striped table-bordered table-hover align-middle mb-0 bg-white">
+                  <caption class="visually-hidden">Overzicht van de opdrachtonderdelen</caption>
+                  <thead class="table-dark">
+                    <tr>
+                      <th scope="col">Rubriek</th>
+                      <th scope="col">Onderdeel</th>
+                      <th scope="col">Status</th>
+                      <th scope="col">Punten</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Grid</td>
+                      <td>Eigen flexbox grid</td>
+                      <td>Afgerond</td>
+                      <td>4</td>
+                    </tr>
+                    <tr>
+                      <td>Bootstrap</td>
+                      <td>Rows &amp; columns</td>
+                      <td>Gerealiseerd</td>
+                      <td>4</td>
+                    </tr>
+                    <tr>
+                      <td>Responsive</td>
+                      <td>Breakpoints (sm, md, lg)</td>
+                      <td>Getest</td>
+                      <td>2</td>
+                    </tr>
+                    <tr>
+                      <td>Code</td>
+                      <td>HTML, CSS en JS</td>
+                      <td>Toegelicht</td>
+                      <td>1</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTIE 2: twee kolommen, elk met een achtergrondafbeelding en een wit tekstpaneel -->
+      <section id="twee-kolommen-1" class="py-4">
+        <div class="container-fluid">
+          <div class="row g-3">
+            <div class="col-12 col-md-6 d-flex align-items-center section-image image-one">
+              <div class="container">
+                <div class="row">
+                  <div class="col-12">
+                    <!-- Extra div voor witte achtergrond en afgeronde hoeken -->
+                    <div class="text-panel">
+                      <h2 class="h3 mb-3">Container &gt; row &gt; col</h2>
+                      <p>Elke sectie begint met een container. Daarna komt een row, en pas daarna de kolommen. In Bootstrap staat de inhoud altijd in een kolom.</p>
+                      <p class="mb-0">Op kleine schermen stapelen de kolommen; vanaf <code>md</code> staan ze naast elkaar.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 d-flex align-items-center section-image image-two">
+              <div class="container">
+                <div class="row">
+                  <div class="col-12">
+                    <div class="text-panel">
+                      <h2 class="h3 mb-3">Twaalf kolommen</h2>
+                      <p>Een row is verdeeld in twaalf kolommen. Met <code>col-md-6</code> gebruik je de helft, met <code>col-md-4</code> een derde.</p>
+                      <p class="mb-0">Dat is hetzelfde principe als ons eigen grid, maar dan getest en consistent in alle browsers.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTIE 3: opnieuw twee kolommen, nu met andere afbeeldingen en tekst -->
+      <section id="twee-kolommen-2" class="py-4">
+        <div class="container-fluid">
+          <div class="row g-3">
+            <div class="col-12 col-md-6 d-flex align-items-center section-image image-three">
+              <div class="container">
+                <div class="row">
+                  <div class="col-12">
+                    <div class="text-panel">
+                      <h2 class="h3 mb-3">Gutters</h2>
+                      <p>De ruimte tussen kolommen heet een gutter. Met <code>g-3</code> op de row geef je alle kolommen dezelfde afstand.</p>
+                      <p class="mb-0">De tekst staat in een extra <code>div</code> met een witte achtergrond en afgeronde hoekjes.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 d-flex align-items-center section-image image-four">
+              <div class="container">
+                <div class="row">
+                  <div class="col-12">
+                    <div class="text-panel">
+                      <h2 class="h3 mb-3">Utilities</h2>
+                      <p>Klasses zoals <code>d-flex</code>, <code>align-items-center</code>, <code>py-5</code> en <code>shadow</code> zijn direct bruikbaar.</p>
+                      <p class="mb-0">Daardoor hebben we weinig eigen CSS nodig: alleen de achtergrondafbeeldingen en het tekstpaneel staan in <code>style.css</code>.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTIE 4: drie kolommen met Bootstrap cards -->
+      <section id="drie-kolommen" class="py-5">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-12 col-md-4">
+              <div class="card h-100 shadow-sm">
+                <img src="./images/cat-card-1.jpg" class="card-img-top" alt="Kat in de eerste kaart">
+                <div class="card-body">
+                  <h2 class="h5 card-title">Kaart één</h2>
+                  <p class="card-text">Deze kaart gebruikt <code>col-md-4</code>: drie van de twaalf kolommen.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+              <div class="card h-100 shadow-sm">
+                <img src="./images/cat-card-2.jpg" class="card-img-top" alt="Kat in de tweede kaart">
+                <div class="card-body">
+                  <h2 class="h5 card-title">Kaart twee</h2>
+                  <p class="card-text">Met <code>h-100</code> krijgen alle drie de kaarten dezelfde hoogte.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+              <div class="card h-100 shadow-sm">
+                <img src="./images/cat-card-3.jpg" class="card-img-top" alt="Kat in de derde kaart">
+                <div class="card-body">
+                  <h2 class="h5 card-title">Kaart drie</h2>
+                  <p class="card-text">Op een telefoon staan de kaarten onder elkaar door <code>col-12</code>.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Extra toevoeging: footer met het huidige jaartal (ingevuld door script.js) -->
+    <footer class="bg-dark text-white py-3 text-center">
+      <div class="container">
+        <p class="mb-0">&copy; <span id="year"></span> Opdracht front-end - Bootstrap grid</p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS bundle via CDN (inclusief Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+    <!-- Eigen JavaScript: altijd ná Bootstrap laden -->
+    <script src="./script.js"></script>
+  </body>
+</html>
